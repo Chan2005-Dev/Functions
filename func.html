@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>functions</title>
+</head>
+<body>
+    
+    <script>
+            function addno(a,b){
+       let add=a+b;
+        return add;
+    }
+    let a=Number(prompt("Enter a Number"));
+    let b=Number(prompt("Enter a Number"));
+
+    let result= addno(a,b);
+    alert(result);
+
+
+    function oddReven(num){
+        if(num%2==0){
+            alert("Even");
+        }
+        else{
+            alert("odd");
+
+        }
+
+    }
+    let num=Number(prompt("to check ODD/EVEN"));
+    oddReven(num);
+
+
+    function large(j,k,l){
+        if(j>k>l){
+            alert("J is GREATEST");
+
+        }
+        else if(j<k>l){
+            alert("K is GREATEST")
+
+        }
+        else{
+            alert('L is GREATEST')
+        }
+        let j=Number(prompt("Larger no 1"));
+        let k=Number(prompt("Larger no 2"));
+        let l=Number(prompt("Larger no 3"));
+
+        large(j,k,l);
+    }
+    </script>
+</body>
+</html>
